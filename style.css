@@ -1,0 +1,7 @@
+
+body{font-family:Arial;background:#0f172a;color:#fff;margin:0;line-height:1.6}
+.hero{text-align:center;padding:60px 20px;background:#111827}
+.profile{width:180px;height:180px;border-radius:50%;object-fit:cover}
+section{padding:40px;max-width:900px;margin:auto}
+.btn{background:#2563eb;color:white;padding:12px 20px;text-decoration:none;border-radius:8px}
+h3{color:#60a5fa}
